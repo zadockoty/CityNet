@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherLink — Ultimate WiFi Management Software</title>
+  <meta name="description" content="AetherLink: Complete WiFi management software. Cloud and on-premise control, AI optimization, guest portals, multi-site, security, and more. English and Kiswahili." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <nav class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80" aria-label="Primary Navigation">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#top" class="flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 rounded-lg">
+          <span class="w-9 h-9 rounded-lg gradient-bg flex items-center justify-center text-white font-bold text-lg">A</span>
+          <span class="font-bold text-xl tracking-tight text-slate-900">Aether<span class="text-brand-600">Link</span></span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="#features" class="hover:text-brand-600 transition" data-i18n="nav_features">Features</a>
+          <a href="#pricing" class="hover:text-brand-600 transition" data-i18n="nav_pricing">Pricing</a>
+          <a href="#how-it-works" class="hover:text-brand-600 transition" data-i18n="nav_how">How it Works</a>
+          <a href="#faq" class="hover:text-brand-600 transition" data-i18n="nav_faq">FAQ</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="flex rounded-lg border border-slate-200 overflow-hidden text-sm font-medium" role="group" aria-label="Language switcher">
+            <button type="button" onclick="setLang('en')" id="btn-en" class="lang-btn px-3 py-1.5 active" aria-pressed="true">EN</button>
+            <button type="button" onclick="setLang('sw')" id="btn-sw" class="lang-btn px-3 py-1.5" aria-pressed="false">SW</button>
+          </div>
+          <a href="#pricing" class="hidden sm:inline-flex items-center px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition shadow-sm" data-i18n="nav_cta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="pt-28 pb-20 gradient-bg text-white hero-pattern relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass text-sm mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">Trusted by 12,000+ networks worldwide</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-6" data-i18n="hero_title">
+            The Complete WiFi Management Platform
+          </h1>
+          <p class="text-lg sm:text-xl text-sky-100 mb-8 max-w-xl leading-relaxed" data-i18n="hero_sub">
+            Control every access point, guest portal, VLAN and security policy from one beautiful dashboard. Cloud or on-premise. Built for homes, businesses and multi-site operators.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#pricing" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-brand-800 font-bold text-base hover:bg-sky-50 transition shadow-lg">
+              <span data-i18n="hero_cta1">Start Free Trial</span>
+              <i class="fas fa-arrow-right text-sm" aria-hidden="true"></i>
+            </a>
+            <button type="button" onclick="openPaymentModal()" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass text-white font-semibold hover:bg-white/15 transition">
+              <i class="fas fa-credit-card" aria-hidden="true"></i>
+              <span data-i18n="hero_cta2">How to Pay</span>
+            </button>
+          </div>
+          <div class="mt-10 flex flex-wrap items-center gap-6 text-sm text-sky-200">
+            <div class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-400" aria-hidden="true"></i> <span data-i18n="hero_point1">14-day free trial</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-400" aria-hidden="true"></i> <span data-i18n="hero_point2">No credit card required</span></div>
+            <div class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-400" aria-hidden="true"></i> <span data-i18n="hero_point3">M-Pesa accepted</span></div>
+          </div>
+        </div>
+
+        <div class="relative hidden lg:block">
+          <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/20 bg-slate-900/40 p-1">
+            <div class="rounded-xl bg-slate-900 p-4">
+              <div class="flex items-center gap-2 mb-4">
+                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                <span class="ml-3 text-xs text-slate-400" data-i18n="dash_title">AetherLink Dashboard</span>
+              </div>
+              <div class="grid grid-cols-3 gap-3 mb-4">
+                <div class="bg-slate-800 rounded-lg p-3">
+                  <div class="text-xs text-slate-400 mb-1" data-i18n="dash_clients">Clients</div>
+                  <div class="text-2xl font-bold text-white">248</div>
+                  <div class="text-xs text-emerald-400">↑ 12%</div>
+                </div>
+                <div class="bg-slate-800 rounded-lg p-3">
+                  <div class="text-xs text-slate-400 mb-1" data-i18n="dash_aps">APs Online</div>
+                  <div class="text-2xl font-bold text-white">36/36</div>
+                  <div class="text-xs text-emerald-400">100%</div>
+                </div>
+                <div class="bg-slate-800 rounded-lg p-3">
+                  <div class="text-xs text-slate-400 mb-1" data-i18n="dash_throughput">Throughput</div>
+                  <div class="text-2xl font-bold text-white">4.2G</div>
+                  <div class="text-xs text-sky-400">Mbps</div>
+                </div>
+              </div>
+              <div class="h-32 bg-slate-800 rounded-lg flex items-end gap-1.5 px-3 pb-3">
+                <div class="flex-1 bg-brand-500/80 rounded-t h-[40%]"></div>
+                <div class="flex-1 bg-brand-400/80 rounded-t h-[65%]"></div>
+                <div class="flex-1 bg-brand-500/80 rounded-t h-[50%]"></div>
+                <div class="flex-1 bg-brand-300/80 rounded-t h-[80%]"></div>
+                <div class="flex-1 bg-brand-400/80 rounded-t h-[55%]"></div>
+                <div class="flex-1 bg-brand-500/80 rounded-t h-[90%]"></div>
+                <div class="flex-1 bg-brand-400/80 rounded-t h-[70%]"></div>
+                <div class="flex-1 bg-brand-300/80 rounded-t h-[45%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-10 bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-sm font-medium text-slate-500 mb-6" data-i18n="trust_title">Built for networks across East Africa and beyond</p>
+      <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-70">
+        <span class="text-lg font-bold text-slate-500">Mobile Money Ready</span>
+        <span class="text-lg font-bold text-slate-500">Hospitality</span>
+        <span class="text-lg font-bold text-slate-500">Campuses</span>
+        <span class="text-lg font-bold text-slate-500">SMEs</span>
+        <span class="text-lg font-bold text-slate-500">WISPs</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4" data-i18n="features_title">Everything you need to run great WiFi</h2>
+        <p class="text-lg text-slate-600" data-i18n="features_sub">From a single home network to hundreds of sites — one platform handles it all.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-cloud" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f1_title">Cloud &amp; On-Premise</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f1_desc">Host in our secure cloud or deploy fully on your own servers. Switch anytime with zero downtime.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f2_title">AI Optimization</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f2_desc">Automatic channel selection, power tuning and load balancing. Your network gets smarter every day.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-violet-100 text-violet-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-users" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f3_title">Guest Captive Portal</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f3_desc">Beautiful branded login pages, voucher codes, social login, time limits and marketing capture.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f4_title">Enterprise Security</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f4_desc">WPA3, RADIUS, VLAN isolation, client isolation, firewall rules and rogue AP detection.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-map-marked-alt" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f5_title">Multi-Site Management</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f5_desc">Manage dozens of locations from one account. Role-based access for teams and partners.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f6_title">Mobile Apps</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f6_desc">iOS &amp; Android apps for monitoring, alerts, and quick changes while you're on the move.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f7_title">Deep Analytics</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f7_desc">Real-time clients, bandwidth usage, signal quality, roaming history and custom reports.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-plug" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f8_title">Vendor Agnostic</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f8_desc">Works with most major AP brands. Migrate existing hardware without ripping and replacing.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm card-hover">
+          <div class="w-12 h-12 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-4"><i class="fas fa-headset" aria-hidden="true"></i></div>
+          <h3 class="font-bold text-lg mb-2" data-i18n="f9_title">24/7 Support</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="f9_desc">Local East African support team + global experts. WhatsApp, email and priority phone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4" data-i18n="how_title">Up and running in minutes</h2>
+        <p class="text-lg text-slate-600" data-i18n="how_sub">Simple setup. Powerful results.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-2xl gradient-bg text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">1</div>
+          <h3 class="font-bold text-xl mb-2" data-i18n="how1_title">Create your account</h3>
+          <p class="text-slate-600" data-i18n="how1_desc">Sign up free. Choose cloud or download the on-premise controller.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-2xl gradient-bg text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">2</div>
+          <h3 class="font-bold text-xl mb-2" data-i18n="how2_title">Adopt your devices</h3>
+          <p class="text-slate-600" data-i18n="how2_desc">Point your access points to AetherLink. They appear automatically.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 rounded-2xl gradient-bg text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">3</div>
+          <h3 class="font-bold text-xl mb-2" data-i18n="how3_title">Configure &amp; enjoy</h3>
+          <p class="text-slate-600" data-i18n="how3_desc">Set SSIDs, security, guest portal and policies. Done.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4" data-i18n="pricing_title">Simple, transparent pricing</h2>
+        <p class="text-lg text-slate-600" data-i18n="pricing_sub">Start free. Scale when you're ready. All plans include core features.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col">
+          <h3 class="font-bold text-xl mb-1" data-i18n="plan_free">Starter</h3>
+          <p class="text-slate-500 text-sm mb-6" data-i18n="plan_free_desc">Perfect for home &amp; small office</p>
+          <div class="mb-6">
+            <span class="text-4xl font-extrabold">$0</span>
+            <span class="text-slate-500" data-i18n="per_month">/month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700 mb-8 check-list flex-1">
+            <li data-i18n="pf1">Up to 5 Access Points</li>
+            <li data-i18n="pf2">1 Site</li>
+            <li data-i18n="pf3">Basic analytics</li>
+            <li data-i18n="pf4">Community support</li>
+            <li data-i18n="pf5">Captive portal (basic)</li>
+          </ul>
+          <button type="button" onclick="selectPlan('Starter', '$0/month')" class="w-full py-3 rounded-xl border-2 border-brand-600 text-brand-700 font-semibold hover:bg-brand-50 transition" data-i18n="btn_start">Get Started Free</button>
+        </div>
+
+        <div class="bg-white rounded-2xl border-2 border-brand-500 p-8 shadow-xl relative flex flex-col">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-brand-600 text-white text-xs font-bold rounded-full" data-i18n="popular">MOST POPULAR</div>
+          <h3 class="font-bold text-xl mb-1" data-i18n="plan_pro">Professional</h3>
+          <p class="text-slate-500 text-sm mb-6" data-i18n="plan_pro_desc">For growing businesses</p>
+          <div class="mb-6">
+            <span class="text-4xl font-extrabold">$29</span>
+            <span class="text-slate-500" data-i18n="per_month">/month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700 mb-8 check-list flex-1">
+            <li data-i18n="pp1">Up to 50 Access Points</li>
+            <li data-i18n="pp2">10 Sites</li>
+            <li data-i18n="pp3">AI optimization</li>
+            <li data-i18n="pp4">Advanced analytics &amp; reports</li>
+            <li data-i18n="pp5">Full captive portal + vouchers</li>
+            <li data-i18n="pp6">Priority email support</li>
+            <li data-i18n="pp7">Mobile apps</li>
+          </ul>
+          <button type="button" onclick="selectPlan('Professional', '$29/month')" class="w-full py-3 rounded-xl bg-brand-600 text-white font-semibold hover:bg-brand-700 transition shadow-md" data-i18n="btn_choose">Choose Professional</button>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col">
+          <h3 class="font-bold text-xl mb-1" data-i18n="plan_ent">Enterprise</h3>
+          <p class="text-slate-500 text-sm mb-6" data-i18n="plan_ent_desc">Unlimited scale &amp; control</p>
+          <div class="mb-6">
+            <span class="text-4xl font-extrabold">$99</span>
+            <span class="text-slate-500" data-i18n="per_month">/month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700 mb-8 check-list flex-1">
+            <li data-i18n="pe1">Unlimited Access Points</li>
+            <li data-i18n="pe2">Unlimited Sites</li>
+            <li data-i18n="pe3">Everything in Pro</li>
+            <li data-i18n="pe4">SSO / SAML</li>
+            <li data-i18n="pe5">API access &amp; webhooks</li>
+            <li data-i18n="pe6">Dedicated support + WhatsApp</li>
+            <li data-i18n="pe7">Custom SLA</li>
+          </ul>
+          <button type="button" onclick="selectPlan('Enterprise', '$99/month')" class="w-full py-3 rounded-xl border-2 border-brand-600 text-brand-700 font-semibold hover:bg-brand-50 transition" data-i18n="btn_contact">Contact Sales</button>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <button type="button" onclick="openPaymentModal()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 text-white font-semibold hover:bg-slate-800 transition">
+          <i class="fas fa-info-circle" aria-hidden="true"></i>
+          <span data-i18n="how_pay_btn">See how to pay (M-Pesa, Cards &amp; more)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold text-center text-slate-900 mb-12" data-i18n="faq_title">Frequently Asked Questions</h2>
+      <div class="space-y-4" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="py-20 gradient-bg text-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-4" data-i18n="cta_title">Ready to take control of your WiFi?</h2>
+      <p class="text-lg text-sky-100 mb-8" data-i18n="cta_sub">Join thousands of networks already running on AetherLink.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#pricing" class="px-8 py-3.5 rounded-xl bg-white text-brand-800 font-bold hover:bg-sky-50 transition" data-i18n="cta_btn1">Start Free Trial</a>
+        <button type="button" onclick="openPaymentModal()" class="px-8 py-3.5 rounded-xl glass font-semibold hover:bg-white/15 transition" data-i18n="cta_btn2">Payment Options</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8 mb-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="w-8 h-8 rounded-lg gradient-bg flex items-center justify-center text-white font-bold">A</span>
+            <span class="font-bold text-white text-lg">AetherLink</span>
+          </div>
+          <p class="text-sm leading-relaxed" data-i18n="footer_desc">The complete WiFi management platform for modern networks.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3" data-i18n="footer_product">Product</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#features" class="hover:text-white" data-i18n="nav_features">Features</a></li>
+            <li><a href="#pricing" class="hover:text-white" data-i18n="nav_pricing">Pricing</a></li>
+            <li><a href="#how-it-works" class="hover:text-white" data-i18n="nav_how">How it Works</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3" data-i18n="footer_support">Support</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#faq" class="hover:text-white" data-i18n="nav_faq">FAQ</a></li>
+            <li><a href="mailto:support@aetherlink.example" class="hover:text-white">support@aetherlink.example</a></li>
+            <li><span>WhatsApp: +254 700 000 000</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3" data-i18n="footer_legal">Legal</h4>
+          <ul class="space-y-2 text-sm">
+            <li><button type="button" onclick="openLegalModal('privacy')" class="hover:text-white text-left" data-i18n="footer_privacy">Privacy Policy</button></li>
+            <li><button type="button" onclick="openLegalModal('terms')" class="hover:text-white text-left" data-i18n="footer_terms">Terms of Service</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+        <p>© 2026 AetherLink. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <p data-i18n="footer_made">Made for East Africa &amp; the world 🌍</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PAYMENT MODAL -->
+  <div id="payment-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto fade-in">
+      <div class="sticky top-0 bg-white border-b border-slate-100 px-6 py-4 flex items-center justify-between rounded-t-2xl">
+        <h3 id="payment-modal-title" class="font-bold text-xl text-slate-900" data-i18n="pay_title">How to Pay</h3>
+        <button type="button" onclick="closePaymentModal()" class="w-8 h-8 rounded-full hover:bg-slate-100 flex items-center justify-center text-slate-500" aria-label="Close payment modal">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-6">
+        <p class="text-slate-600 text-sm" data-i18n="pay_intro">Choose the method that works best for you. We support local and international payments.</p>
+
+        <div id="selected-plan-box" class="hidden bg-brand-50 border border-brand-200 rounded-xl p-4">
+          <div class="text-sm text-brand-800 font-medium" data-i18n="selected_plan">Selected plan:</div>
+          <div id="selected-plan-name" class="text-lg font-bold text-brand-900"></div>
+        </div>
+
+        <!-- M-Pesa STK Push + Manual Pay Bill -->
+        <div class="border border-slate-200 rounded-xl p-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-green-100 text-green-700 flex items-center justify-center font-bold text-sm">M</div>
+            <div>
+              <h4 class="font-bold" data-i18n="pay_mpesa">M-Pesa (Recommended)</h4>
+              <p class="text-xs text-slate-500" data-i18n="pay_mpesa_sub">Kenya, Tanzania &amp; East Africa</p>
+            </div>
+          </div>
+
+          <form id="mpesa-stk-form" onsubmit="handleMpesaFormSubmit(event)" class="space-y-2.5 pt-1">
+            <input id="mpesa-phone" type="tel" required placeholder="2547XXXXXXXX" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            <input id="mpesa-email" type="email" placeholder="billing@example.com (for activation)" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            <button type="submit" class="w-full py-2.5 rounded-lg bg-emerald-600 text-white font-semibold text-sm hover:bg-emerald-700 transition">Send M-Pesa STK Push</button>
+          </form>
+
+          <ol class="text-sm text-slate-700 space-y-1.5 list-decimal list-inside pt-2 border-t border-slate-100">
+            <li data-i18n="mpesa1">Go to M-Pesa menu on your phone</li>
+            <li data-i18n="mpesa2">Select Lipa na M-Pesa → Pay Bill</li>
+            <li data-i18n="mpesa3">Business Number: <strong>400400</strong></li>
+            <li data-i18n="mpesa4">Account Number: Your email or phone</li>
+            <li data-i18n="mpesa5">Enter amount matching your plan</li>
+            <li data-i18n="mpesa6">Enter your M-Pesa PIN and confirm</li>
+          </ol>
+          <p class="text-xs text-slate-500" data-i18n="mpesa_note">After payment, reply with the M-Pesa code on WhatsApp or email for instant activation.</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center"><i class="fas fa-credit-card" aria-hidden="true"></i></div>
+            <div>
+              <h4 class="font-bold" data-i18n="pay_card">Credit / Debit Card</h4>
+              <p class="text-xs text-slate-500">Visa • Mastercard • American Express</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-600 mb-3" data-i18n="pay_card_desc">Secure payment via our checkout. Instant activation.</p>
+          <button type="button" onclick="handleCardCheckout()" class="w-full py-2.5 rounded-lg bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition" data-i18n="pay_card_btn">Pay with Card</button>
+          <p id="card-status" class="hidden mt-3 text-xs font-medium text-brand-700 bg-brand-50 border border-brand-200 rounded-lg p-2.5"></p>
+        </div>
+
+        <!-- Bank -->
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center"><i class="fas fa-university" aria-hidden="true"></i></div>
+            <div>
+              <h4 class="font-bold" data-i18n="pay_bank">Bank Transfer</h4>
+              <p class="text-xs text-slate-500" data-i18n="pay_bank_sub">Kenya, Tanzania, International</p>
+            </div>
+          </div>
+          <div class="text-sm text-slate-700 space-y-1">
+            <p><span class="text-slate-500" data-i18n="bank_name">Bank:</span> Equity Bank / CRDB</p>
+            <p><span class="text-slate-500" data-i18n="bank_acc">Account Name:</span> AetherLink Technologies Ltd</p>
+            <p><span class="text-slate-500" data-i18n="bank_num">Account No:</span> 0123456789</p>
+          </div>
+        </div>
+
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-900">
+          <strong data-i18n="pay_help_title">Need help?</strong>
+          <span data-i18n="pay_help">WhatsApp us at +254 700 000 000 or email billing@aetherlink.example — we activate accounts within minutes during business hours.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEGAL MODAL -->
+  <div id="legal-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[85vh] overflow-y-auto fade-in">
+      <div class="sticky top-0 bg-white border-b border-slate-100 px-6 py-4 flex items-center justify-between rounded-t-2xl">
+        <h3 id="legal-modal-title" class="font-bold text-xl text-slate-900">Legal</h3>
+        <button type="button" onclick="closeLegalModal()" class="w-8 h-8 rounded-full hover:bg-slate-100 flex items-center justify-center text-slate-500" aria-label="Close legal modal">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="p-6 text-sm text-slate-600 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
