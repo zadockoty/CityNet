@@ -8,7 +8,7 @@ const TRANSLATIONS = {
     hero_sub: "Control every access point, guest portal, VLAN and security policy from one beautiful dashboard. Cloud or on-premise. Built for homes, businesses and multi-site operators.",
     hero_cta1: "Start Free Trial", hero_cta2: "How to Pay",
     hero_point1: "14-day free trial", hero_point2: "No credit card required", hero_point3: "M-Pesa accepted",
-    dash_title: "AetherLink Dashboard", dash_clients: "Clients", dash_aps: "APs Online", dash_throughput: "Throughput",
+    dash_title: "City Net Dashboard", dash_clients: "Clients", dash_aps: "APs Online", dash_throughput: "Throughput",
     trust_title: "Built for networks across East Africa and beyond",
     features_title: "Everything you need to run great WiFi",
     features_sub: "From a single home network to hundreds of sites — one platform handles it all.",
@@ -23,7 +23,7 @@ const TRANSLATIONS = {
     f9_title: "24/7 Support", f9_desc: "Local East African support team + global experts. WhatsApp, email and priority phone.",
     how_title: "Up and running in minutes", how_sub: "Simple setup. Powerful results.",
     how1_title: "Create your account", how1_desc: "Sign up free. Choose cloud or download the on-premise controller.",
-    how2_title: "Adopt your devices", how2_desc: "Point your access points to AetherLink. They appear automatically.",
+    how2_title: "Adopt your devices", how2_desc: "Point your access points to City Net. They appear automatically.",
     how3_title: "Configure & enjoy", how3_desc: "Set SSIDs, security, guest portal and policies. Done.",
     pricing_title: "Simple, transparent pricing", pricing_sub: "Start free. Scale when you're ready. All plans include core features.",
     plan_free: "Starter", plan_free_desc: "Perfect for home & small office",
@@ -35,7 +35,7 @@ const TRANSLATIONS = {
     pe1: "Unlimited Access Points", pe2: "Unlimited Sites", pe3: "Everything in Pro", pe4: "SSO / SAML", pe5: "API access & webhooks", pe6: "Dedicated support + WhatsApp", pe7: "Custom SLA",
     btn_start: "Get Started Free", btn_choose: "Choose Professional", btn_contact: "Contact Sales",
     how_pay_btn: "See how to pay (M-Pesa, Cards & more)", faq_title: "Frequently Asked Questions",
-    cta_title: "Ready to take control of your WiFi?", cta_sub: "Join thousands of networks already running on AetherLink.",
+    cta_title: "Ready to take control of your WiFi?", cta_sub: "Join thousands of networks already running on City Net.",
     cta_btn1: "Start Free Trial", cta_btn2: "Payment Options",
     footer_desc: "The complete WiFi management platform for modern networks.",
     footer_product: "Product", footer_support: "Support", footer_legal: "Legal",
@@ -51,7 +51,7 @@ const TRANSLATIONS = {
     pay_bank: "Bank Transfer", pay_bank_sub: "Kenya, Tanzania, International",
     bank_name: "Bank:", bank_acc: "Account Name:", bank_num: "Account No:",
     pay_help_title: "Need help?",
-    pay_help: "WhatsApp us at +254 700 000 000 or email billing@aetherlink.example — we activate accounts within minutes during business hours."
+    pay_help: "WhatsApp us at +254 700 000 000 or email billing@citynet.example — we activate accounts within minutes during business hours."
   },
   sw: {
     nav_features: "Vipengele", nav_pricing: "Bei", nav_how: "Jinsi Inavyofanya Kazi", nav_faq: "Maswali", nav_cta: "Anza Sasa",
@@ -60,7 +60,7 @@ const TRANSLATIONS = {
     hero_sub: "Dhibiti kila access point, lango la wageni, VLAN na sera za usalama kutoka dashibodi moja. Wingu au seva yako.",
     hero_cta1: "Jaribu Bure", hero_cta2: "Jinsi ya Kulipa",
     hero_point1: "Jaribio la siku 14 bure", hero_point2: "Hakuna kadi inayohitajika", hero_point3: "M-Pesa inakubaliwa",
-    dash_title: "Dashibodi ya AetherLink", dash_clients: "Wateja", dash_aps: "AP Mtandaoni", dash_throughput: "Kasi",
+    dash_title: "Dashibodi ya City Net", dash_clients: "Wateja", dash_aps: "AP Mtandaoni", dash_throughput: "Kasi",
     trust_title: "Imejengwa kwa mitandao Afrika Mashariki na kwingineko",
     features_title: "Kila unachohitaji kuendesha WiFi bora",
     features_sub: "Kuanzia nyumbani hadi maeneo mamia — jukwaa moja linatosha.",
@@ -75,7 +75,7 @@ const TRANSLATIONS = {
     f9_title: "Msaada wa 24/7", f9_desc: "Timu ya Afrika Mashariki na wataalamu wa kimataifa kupitia WhatsApp, barua pepe na simu.",
     how_title: "Tayari kutumika kwa dakika chache", how_sub: "Usanidi rahisi. Matokeo imara.",
     how1_title: "Fungua akaunti", how1_desc: "Jisajili bure. Chagua wingu au pakua kidhibiti cha ndani.",
-    how2_title: "Unganisha vifaa", how2_desc: "Elekeza access points zako kwa AetherLink na zitaonekana moja kwa moja.",
+    how2_title: "Unganisha vifaa", how2_desc: "Elekeza access points zako kwa City Net na zitaonekana moja kwa moja.",
     how3_title: "Sanidi na utumie", how3_desc: "Weka SSID, usalama, lango la wageni na sera. Imekamilika.",
     pricing_title: "Bei rahisi na zilizo wazi", pricing_sub: "Anza bure. Kua kadri unavyohitaji.",
     plan_free: "Mwanzo", plan_free_desc: "Nzuri kwa nyumbani na ofisi ndogo",
@@ -87,7 +87,7 @@ const TRANSLATIONS = {
     pe1: "Access Points zisizo na kikomo", pe2: "Maeneo yasiyo na kikomo", pe3: "Yote yaliyo katika Kitaalamu", pe4: "SSO / SAML", pe5: "API na webhooks", pe6: "Msaada maalum + WhatsApp", pe7: "Mkataba maalum (SLA)",
     btn_start: "Anza Bure", btn_choose: "Chagua Kitaalamu", btn_contact: "Wasiliana na Mauzo",
     how_pay_btn: "Jinsi ya kulipa (M-Pesa, Kadi na zaidi)", faq_title: "Maswali Yanayoulizwa Mara kwa Mara",
-    cta_title: "Uko tayari kudhibiti WiFi yako?", cta_sub: "Jiunge na maelfu ya mitandao inayotumia AetherLink.",
+    cta_title: "Uko tayari kudhibiti WiFi yako?", cta_sub: "Jiunge na maelfu ya mitandao inayotumia City Net.",
     cta_btn1: "Anza Jaribio Bure", cta_btn2: "Njia za Malipo",
     footer_desc: "Mfumo kamili wa kusimamia WiFi kwa mitandao ya kisasa.",
     footer_product: "Bidhaa", footer_support: "Msaada", footer_legal: "Sheria",
@@ -103,7 +103,7 @@ const TRANSLATIONS = {
     pay_bank: "Uhamisho wa Benki", pay_bank_sub: "Kenya, Tanzania, Kimataifa",
     bank_name: "Benki:", bank_acc: "Jina la Akaunti:", bank_num: "Namba ya Akaunti:",
     pay_help_title: "Unahitaji msaada?",
-    pay_help: "Tutumie ujumbe WhatsApp +254 700 000 000 au billing@aetherlink.example — tunawasha akaunti ndani ya dakika chache."
+    pay_help: "Tutumie ujumbe WhatsApp +254 700 000 000 au billing@citynet.example — tunawasha akaunti ndani ya dakika chache."
   }
 };
 
@@ -122,11 +122,11 @@ const FAQS = {
 
 const LEGAL_DOCS = {
   en: {
-    privacy: { title: "Privacy Policy", paragraphs: ["AetherLink collects only the account, billing, and telemetry metadata required to operate managed WiFi controllers.", "Guest captive portal data is isolated per tenant and is never sold to third-party data brokers."] },
+    privacy: { title: "Privacy Policy", paragraphs: ["City Net collects only the account, billing, and telemetry metadata required to operate managed WiFi controllers.", "Guest captive portal data is isolated per tenant and is never sold to third-party data brokers."] },
     terms: { title: "Terms of Service", paragraphs: ["Subscriptions renew monthly unless canceled before the next billing cycle.", "Operators are responsible for complying with local telecommunications and lawful-interception regulations."] }
   },
   sw: {
-    privacy: { title: "Sera ya Faragha", paragraphs: ["AetherLink hukusanya taarifa za akaunti, malipo na ufuatiliaji wa mtandao zinazohitajika kuendesha huduma pekee.", "Taarifa za lango la wageni hutengwa kwa kila mteja na haziuzwi kwa wahusika wengine."] },
+    privacy: { title: "Sera ya Faragha", paragraphs: ["City Net hukusanya taarifa za akaunti, malipo na ufuatiliaji wa mtandao zinazohitajika kuendesha huduma pekee.", "Taarifa za lango la wageni hutengwa kwa kila mteja na haziuzwi kwa wahusika wengine."] },
     terms: { title: "Sheria na Masharti", paragraphs: ["Usajili hujifanya upya kila mwezi isipokuwa ukisitishwa kabla ya mzunguko unaofuata.", "Wasimamizi wa mtandao wanawajibika kufuata sheria za mawasiliano za eneo husika."] }
   }
 };
