@@ -1,5 +1,5 @@
 {
-  "name": "aetherlink-backend",
+  "name": "citynet-backend",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,6 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "better-sqlite3": "^11.0.0",
     "express": "^4.21.0",
     "stripe": "^17.0.0"
   }
