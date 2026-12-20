@@ -172,13 +172,13 @@ function renderFaq() {
   container.innerHTML = "";
   items.forEach((item, index) => {
     const details = document.createElement("details");
-    details.className = "border border-slate-200 rounded-xl p-4 bg-slate-50/50";
+    details.className = "border border-zinc-800 rounded-xl p-4 bg-zinc-950 text-zinc-100";
     if (index === 0) details.open = true;
     const summary = document.createElement("summary");
-    summary.className = "font-semibold text-slate-900 cursor-pointer";
+    summary.className = "font-semibold text-white cursor-pointer";
     summary.textContent = item.q;
     const p = document.createElement("p");
-    p.className = "mt-2 text-sm text-slate-600 leading-relaxed";
+    p.className = "mt-2 text-sm text-zinc-300 leading-relaxed";
     p.textContent = item.a;
     details.append(summary, p);
     container.appendChild(details);
